@@ -1,6 +1,5 @@
 package com.example.rama.SpringBootRest.reservation.availability;
 
-import com.example.rama.SpringBootRest.reservation.ReservationService;
 import jakarta.validation.Valid;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
